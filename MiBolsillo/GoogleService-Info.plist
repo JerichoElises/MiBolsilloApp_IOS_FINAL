@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyDC0N6TgOQFu2b8G-60e4NR5gxnS2YwI-s</string>
+	<key>GCM_SENDER_ID</key>
+	<string>555812835514</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.cibertec.MiBolsillo</string>
+	<key>PROJECT_ID</key>
+	<string>mibolsilloimg</string>
+	<key>STORAGE_BUCKET</key>
+	<string>mibolsilloimg.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:555812835514:ios:4141928762f9dcd75cb283</string>
+</dict>
+</plist>

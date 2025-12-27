@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="24411" systemVersion="24G325" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithSwiftData="YES" userDefinedModelVersionIdentifier="GastoCell">
+    <entity name="Categoria" representedClassName="Categoria" syncable="YES" codeGenerationType="class">
+        <attribute name="esIngreso" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="nombreCategoria" optional="YES" attributeType="String"/>
+        <relationship name="transaccion" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="Transaccion" inverseName="categoria" inverseEntity="Transaccion"/>
+        <relationship name="usuario" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Usuario" inverseName="categoria" inverseEntity="Usuario"/>
+    </entity>
+    <entity name="Transaccion" representedClassName="Transaccion" syncable="YES" codeGenerationType="class">
+        <attribute name="fecha" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="monto" optional="YES" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="nota" optional="YES" attributeType="String"/>
+        <relationship name="categoria" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Categoria" inverseName="transaccion" inverseEntity="Categoria"/>
+        <relationship name="usuario" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Usuario" inverseName="transaccion" inverseEntity="Usuario"/>
+    </entity>
+    <entity name="Usuario" representedClassName="Usuario" syncable="YES" codeGenerationType="class">
+        <attribute name="apellido" optional="YES" attributeType="String"/>
+        <attribute name="contrasena" optional="YES" attributeType="String"/>
+        <attribute name="fechaNacimiento" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="fotoPerfil" optional="YES" attributeType="Binary"/>
+        <attribute name="nombre" optional="YES" attributeType="String"/>
+        <attribute name="uid" optional="YES" attributeType="String"/>
+        <attribute name="uidFirebase" optional="YES" attributeType="String"/>
+        <attribute name="usuario" optional="YES" attributeType="String"/>
+        <relationship name="categoria" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="Categoria" inverseName="usuario" inverseEntity="Categoria"/>
+        <relationship name="transaccion" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="Transaccion" inverseName="usuario" inverseEntity="Transaccion"/>
+    </entity>
+</model>
